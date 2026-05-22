@@ -22,7 +22,7 @@ jobs:
 
     steps:
     - name: Check out the PR
-      uses: actions/checkout@v4
+      uses: actions/checkout@v6
 
     # Get the list of directories containing changed config files:
     - name: Get changed directories
